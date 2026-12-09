@@ -1,10 +1,28 @@
-@media screen and (max-width: 748px) {
+@media screen and (max-width: 1224px) {
   body {
-    height: 600px;
+    min-height: 100vh;
     background-position: center;
   }
 
-  nav {
+  #first-nav,
+  .unique-nav {
     display: none;
+  }
+
+  .show-nav {
+    display: inline;
+    background-color: rgba(119, 119, 119, 0.134);
+    border-radius: 10px;
+  }
+
+  #buttons {
+    position: relative;
+    bottom: 500px;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  button {
+    width: 90%;
   }
 }
