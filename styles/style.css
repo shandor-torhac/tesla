@@ -1,0 +1,27 @@
+body {
+  background-image: url(../assets/images/background.jpg);
+  background-size: cover;
+  font-family: "Roboto", sans-serif;
+  max-width: 1200px;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+img {
+  width: 115px;
+  height: 12px;
+}
+
+li {
+  display: inline;
+  padding: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
